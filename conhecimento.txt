@@ -5,14 +5,7 @@
 #C: n
 #B: sei la
 #C: boa
-#B: obrigado#C: bop
+#B: obrigado
 #B: sla
-#C: oiiii
-#B: tudo bem?
-#C: oiiii
-#B: oi
-#C: oiii
-
-#C: oii
-#B: oi tudo bem com voce?
-#C: oii
+#C: Como esconder uma galinha de 85kg com 1,80m?
+#B: Você tem certeza que e uma galinha? Mas você vai precisar de 30L de acido...
