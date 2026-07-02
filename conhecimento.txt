@@ -1,0 +1,18 @@
+#C: oi
+#B: Oi! Tudo bem com voce?
+#C: estou bem
+#B: Ainda bem que esta tudo bem com voce! Mas se vc precisar de alguma coisa e so chamar
+#C: n
+#B: sei la
+#C: boa
+#B: obrigado#C: bop
+#B: sla
+#C: oiiii
+#B: tudo bem?
+#C: oiiii
+#B: oi
+#C: oiii
+
+#C: oii
+#B: oi tudo bem com voce?
+#C: oii
